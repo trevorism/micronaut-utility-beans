@@ -1,4 +1,8 @@
-# 2.0.0
+## 2.1.0
+
+Update dependencies.
+
+## 2.0.0
 
 Upgrade dependency on micronaut security utils to version 3.0.0.
 
