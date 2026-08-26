@@ -38,8 +38,8 @@ micronaut{
 }
 
 dependencies {
-    api 'com.trevorism:micronaut-security-utils:3.1.0'
-    api 'com.trevorism:secure-http-utils:3.2.1'
+    api 'com.trevorism:micronaut-security-utils:3.2.0'
+    api 'com.trevorism:secure-http-utils:3.3.0'
     implementation 'io.micronaut:micronaut-http:5.1.10'
 
     annotationProcessor 'io.micronaut:micronaut-inject-java:5.1.10'
