@@ -18,7 +18,7 @@ buildscript {
 }
 
 plugins{
-    id("io.micronaut.library") version "5.0.2"
+    id("io.micronaut.library") version "5.1.0"
     id "jacoco"
 }
 
@@ -33,19 +33,19 @@ repositories {
 }
 
 micronaut{
-    version = "5.1.0"
+    version = "5.2.10"
     importMicronautPlatform = false
 }
 
 dependencies {
-    api 'com.trevorism:micronaut-security-utils:3.2.0'
+    api 'com.trevorism:micronaut-security-utils:3.3.0'
     api 'com.trevorism:secure-http-utils:3.3.0'
-    implementation 'io.micronaut:micronaut-http:5.1.10'
+    implementation 'io.micronaut:micronaut-http:5.2.30'
 
-    annotationProcessor 'io.micronaut:micronaut-inject-java:5.1.10'
-    annotationProcessor 'io.micronaut.security:micronaut-security-annotations:5.3.1'
-    testAnnotationProcessor 'io.micronaut:micronaut-inject-java:5.1.10'
-    testAnnotationProcessor 'io.micronaut.security:micronaut-security-annotations:5.3.1'
+    annotationProcessor 'io.micronaut:micronaut-inject-java:5.2.30'
+    annotationProcessor 'io.micronaut.security:micronaut-security-annotations:5.5.4'
+    testAnnotationProcessor 'io.micronaut:micronaut-inject-java:5.2.30'
+    testAnnotationProcessor 'io.micronaut.security:micronaut-security-annotations:5.5.4'
 
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation 'org.junit.platform:junit-platform-launcher'
