@@ -1,3 +1,8 @@
+## 2.3.0
+
+Depend on micronaut-security-utils 3.4.0: services verify tokens with secure-utils `TokenVerifier`, so RS256 tokens signed by a
+key in auth's published key set are accepted alongside legacy HS512 tokens, and a `TokenVerifier` bean is available to inject.
+
 ## 2.2.0
 
 Depend on micronaut-security-utils 3.3.0: routes that require `system` or `admin` refuse tokens that carry a tenant claim unless they set `@Secure(allowTenant = true)`.
