@@ -39,7 +39,7 @@ micronaut{
 
 dependencies {
     api 'com.trevorism:micronaut-security-utils:4.0.1'
-    api 'com.trevorism:secure-http-utils:3.3.0'
+    api 'com.trevorism:secure-http-utils:3.4.0'
     implementation 'io.micronaut:micronaut-http:5.2.30'
 
     annotationProcessor 'io.micronaut:micronaut-inject-java:5.2.30'
@@ -51,6 +51,10 @@ dependencies {
     testImplementation 'org.junit.platform:junit-platform-launcher'
     testImplementation 'org.junit.jupiter:junit-jupiter-api'
     testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine'
+
+    constraints {
+        implementation 'org.slf4j:slf4j-api:2.0.18'
+    }
 }
 
 test {
