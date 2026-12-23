@@ -1,3 +1,8 @@
+## 3.0.0
+
+Depend on micronaut-security-utils 4.0.0: services trust only auth's published key set, so tokens signed with the former shared
+HS512 key are refused, and the verifier loads its keys at startup. `SecurityConstants.Config.SIGNING_KEY` is gone.
+
 ## 2.3.0
 
 Depend on micronaut-security-utils 3.4.1: services verify tokens with secure-utils `TokenVerifier`, so RS256 tokens signed by a
