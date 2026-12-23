@@ -1,3 +1,9 @@
+## 3.0.2
+
+Depend on secure-http-utils 3.4.0: services fetch one app token per instance and client, shared by concurrent callers
+and refreshed a minute before it expires, instead of one per concurrent request.
+slf4j-api is pinned to the platform's 2.0.18 so compile and runtime classpaths match.
+
 ## 3.0.1
 
 Align with Micronaut platform 5.2.11 and micronaut-security-utils 4.0.1: micronaut-security-annotations 5.4.4, the
