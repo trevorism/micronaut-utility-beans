@@ -1,3 +1,8 @@
+## 3.0.1
+
+Align with Micronaut platform 5.2.11 and micronaut-security-utils 4.0.1: micronaut-security-annotations 5.4.4, the
+platform's version.
+
 ## 3.0.0
 
 Depend on micronaut-security-utils 4.0.0: services trust only auth's published key set, so tokens signed with the former shared
