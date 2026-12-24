@@ -1,3 +1,8 @@
+## 3.0.3
+
+Depend on micronaut-security-utils 4.1.0: a token that reaches a new instance before auth's published key set has
+loaded waits up to 5 seconds for it, off the event loop, instead of being refused with 401 after 1 second.
+
 ## 3.0.2
 
 Depend on secure-http-utils 3.4.0: services fetch one app token per instance and client, shared by concurrent callers
